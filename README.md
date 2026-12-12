@@ -8,7 +8,7 @@ included as a selectable skin for Marceline.
 ## Install
 
 Set up MVS Classic v0.2.2 with its open beta import and install the
-[drag-and-drop add-on](https://github.com/sycaustik/mvs-classic-mods#set-up).
+[Classic Mod Installer](https://github.com/sycaustik/classic-mod-installer#set-up).
 
 ## Marceline and Marshall Lee
 
@@ -22,5 +22,5 @@ Disable the gameplay mod in the Mods menu to return to the official build for on
 
 Please link to this repository's releases when sharing the mod. Check with
 the maintainer before reuploading the packs or publishing modified versions.
-The [add-on source repository](https://github.com/sycaustik/mvs-classic-mods)
+The [Classic Mod Installer source repository](https://github.com/sycaustik/classic-mod-installer)
 is the place to fork the launcher and runtime code.
