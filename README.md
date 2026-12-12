@@ -17,3 +17,10 @@ Drop the single `Marceline-with-Marshall-Lee.mvschar` file onto
 `Play Online or Drop Mod.exe`. Open Marceline's skin picker to select Marshall Lee.
 
 Disable the gameplay mod in the Mods menu to return to the official build for online play.
+
+## Sharing
+
+Please link to this repository's releases when sharing the mod. Check with
+the maintainer before reuploading the packs or publishing modified versions.
+The [add-on source repository](https://github.com/sycaustik/mvs-classic-mods)
+is the place to fork the launcher and runtime code.
