@@ -3,7 +3,9 @@
 Marceline joins MVS Classic with three signature perks. Marshall Lee is
 included as a selectable skin for Marceline.
 
-[Preview release](https://github.com/sycaustik/mvs-classic-marceline/releases/tag/preview-0.2.2.1)
+[Preview 2 — Fixed](https://github.com/sycaustik/mvs-classic-marceline/releases/tag/preview-0.2.2.2)
+
+Preview 2 restores Marceline’s move timing, hitboxes, animations, sound effects and voice cues.
 
 ## Install
 
@@ -12,8 +14,13 @@ Set up MVS Classic v0.2.2 with its open beta import and install the
 
 ## Marceline and Marshall Lee
 
-[Download Marceline with Marshall Lee](https://github.com/sycaustik/mvs-classic-marceline/releases/download/preview-0.2.2.1/Marceline-with-Marshall-Lee.mvschar).
-Drop the single `Marceline-with-Marshall-Lee.mvschar` file onto
+[Download Marceline with Marshall Lee](https://github.com/sycaustik/mvs-classic-marceline/releases/download/preview-0.2.2.2/Marceline-with-Marshall-Lee.mvschar).
+
+**Updating from Preview 1?** Close the game, replace the previous Marceline file in
+`Mod Playtest/data/mods`, then double-click **Play Installed Mods**. Keep only one
+Marceline `.mvschar` file in that folder.
+
+For a first install, drop the single `Marceline-with-Marshall-Lee.mvschar` file onto
 `Play Online or Drop Mod.exe`. Open Marceline's skin picker to select Marshall Lee.
 
 Disable the gameplay mod in the Mods menu to return to the official build for online play.
